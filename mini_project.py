@@ -82,25 +82,26 @@ while True:
                 print("Số lượng không hợp lệ, vui lòng nhập lại!")
             else: 
                 break
-            if product == 1:
-                if quantity > laptop_stock: 
-                    print("Không đủ hàng!") 
-                else: 
-                    laptop_stock -= quantity 
-                    print("Xuất Laptop thành công!") 
-            elif product == 2: 
-                if quantity > phone_stock: 
-                    print("Không đủ hàng!") 
-                else: 
-                    phone_stock -= quantity 
-                    print("Xuất Phone thành công!") 
-            elif product == 3: 
-                if quantity > tablet_stock: 
-                    print("Không đủ hàng!") 
-                else: 
-                    tablet_stock -= quantity
-                    print("Xuất Tablet thành công!")
-            else: print("Mặt hàng không hợp lệ!")
+        if product == 1:
+            if quantity > laptop_stock: 
+                print("Không đủ hàng!") 
+            else: 
+                laptop_stock -= quantity 
+                print("Xuất Laptop thành công!") 
+        elif product == 2: 
+            if quantity > phone_stock: 
+                print("Không đủ hàng!") 
+            else: 
+                phone_stock -= quantity 
+                print("Xuất Phone thành công!") 
+        elif product == 3: 
+            if quantity > tablet_stock: 
+                print("Không đủ hàng!") 
+            else: 
+                tablet_stock -= quantity
+                print("Xuất Tablet thành công!")
+        else: 
+            print("Mặt hàng không hợp lệ!")
 
     elif choice == "4":
 
